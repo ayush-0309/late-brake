@@ -6,6 +6,13 @@
     <description>Formula 1 news, history, fun facts and what happened on this day.</description>
     <language>en</language>
     <item>
+      <title>Russell beats Antonelli to F1 Qatar GP pole for Mercedes</title>
+      <link>https://www.latebrake.in/blog/russell-pole-qatar-gp-2026.html</link>
+      <guid>https://www.latebrake.in/blog/russell-pole-qatar-gp-2026.html</guid>
+      <pubDate>Sun, 29 Nov 2026 03:30:00 GMT</pubDate>
+      <description>George Russell took pole for the F1 Qatar Grand Prix by 0.128 seconds from Mercedes team-mate Kimi Antonelli, with McLaren filling the second row.</description>
+    </item>
+    <item>
       <title>How Peter Gethin won the 1971 Italian GP by 0.01 seconds</title>
       <link>https://www.latebrake.in/blog/gethin-monza-1971-closest-finish.html</link>
       <guid>https://www.latebrake.in/blog/gethin-monza-1971-closest-finish.html</guid>
@@ -207,13 +214,6 @@
       <guid>https://www.latebrake.in/blog/f1-engine-facts.html</guid>
       <pubDate>Sat, 21 Nov 2026 12:30:00 GMT</pubDate>
       <description>A 16-cylinder winner, a road car engine that made a champion and a team that never started a race: six true stories from F1 engine history.</description>
-    </item>
-    <item>
-      <title>F1 agrees to bring back V8 engines from 2030</title>
-      <link>https://www.latebrake.in/blog/f1-v8-engines-return-2030.html</link>
-      <guid>https://www.latebrake.in/blog/f1-v8-engines-return-2030.html</guid>
-      <pubDate>Sat, 21 Nov 2026 09:30:00 GMT</pubDate>
-      <description>The FIA says F1 and every engine maker have agreed on a 2.1-litre turbocharged V8 with a smaller hybrid part, a year earlier than the next rules were due.</description>
     </item>
   </channel>
 </rss>
