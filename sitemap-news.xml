@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/ferrari-monza-1988-one-two.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-11-30T18:00:00+05:30</news:publication_date>
+      <news:title>How Ferrari ended McLaren&#39;s 1988 winning run at Monza</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/red-bull-mclaren-tied-abu-dhabi-finale.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -54,14 +62,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-11-29T09:00:00+05:30</news:publication_date>
       <news:title>Russell beats Antonelli to F1 Qatar GP pole for Mercedes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/gethin-monza-1971-closest-finish.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-11-28T18:00:00+05:30</news:publication_date>
-      <news:title>How Peter Gethin won the 1971 Italian GP by 0.01 seconds</news:title>
     </news:news>
   </url>
 </urlset>
