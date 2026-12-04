@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/mercedes-split-spec-abu-dhabi-test.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-04T09:00:00+05:30</news:publication_date>
+      <news:title>Mercedes to run two different car specs at F1 Abu Dhabi GP</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/surtees-clark-monza-1967.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -54,14 +62,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-02T12:00:00+05:30</news:publication_date>
       <news:title>F1 Abu Dhabi Grand Prix 2026: race time in India and full schedule</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/drivers-call-for-qatar-track-changes.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-02T09:00:00+05:30</news:publication_date>
-      <news:title>Hamilton and Norris call for F1 Qatar track changes</news:title>
     </news:news>
   </url>
 </urlset>
