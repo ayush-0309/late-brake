@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/hadjar-maiden-pole-abu-dhabi-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-06T09:00:00+05:30</news:publication_date>
+      <news:title>Hadjar takes first F1 pole at Abu Dhabi GP ahead of Antonelli</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/vettel-2010-abu-dhabi-title.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -54,14 +62,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-04T12:00:00+05:30</news:publication_date>
       <news:title>On this day: Raul Boesel born, Ferrari winner Patrick Tambay dies</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/mercedes-split-spec-abu-dhabi-test.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-04T09:00:00+05:30</news:publication_date>
-      <news:title>Mercedes to run two different car specs at F1 Abu Dhabi GP</news:title>
     </news:news>
   </url>
 </urlset>
