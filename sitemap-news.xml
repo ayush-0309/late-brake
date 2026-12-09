@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/brabham-fan-car-1978-swedish-gp.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-09T18:00:00+05:30</news:publication_date>
+      <news:title>How Brabham&#39;s fan car won its only F1 race in Sweden in 1978</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/hadjar-fastest-abu-dhabi-test-2026.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -54,14 +62,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-08T09:00:00+05:30</news:publication_date>
       <news:title>Mike Krack leaves Aston Martin F1 team after five seasons</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/lauda-monza-1976-comeback.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-07T18:00:00+05:30</news:publication_date>
-      <news:title>How Lauda raced at Monza six weeks after his 1976 fire</news:title>
     </news:news>
   </url>
 </urlset>
