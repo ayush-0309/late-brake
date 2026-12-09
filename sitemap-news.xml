@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/mclaren-right-of-review-norris-penalty.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-09T09:00:00+05:30</news:publication_date>
+      <news:title>McLaren asks F1 stewards to review Norris Abu Dhabi penalty</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/f1-team-boss-facts.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -54,14 +62,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-07T12:00:00+05:30</news:publication_date>
       <news:title>On this day: Kubica is born and Norris wins the 2025 F1 title</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/verstappen-wins-abu-dhabi-gp-2026.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-07T09:00:00+05:30</news:publication_date>
-      <news:title>Verstappen wins F1 Abu Dhabi GP with late pass on Piastri</news:title>
     </news:news>
   </url>
 </urlset>
