@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/mclaren-norris-review-hearing-friday.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T15:00:00+05:30</news:publication_date>
+      <news:title>FIA to hear McLaren&#39;s Norris penalty review on Friday</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/on-this-day-10-december.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -54,14 +62,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-08T18:00:00+05:30</news:publication_date>
       <news:title>Six F1 team boss facts that sound made up, but are true</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/audi-new-f1-engine-2028.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-08T15:00:00+05:30</news:publication_date>
-      <news:title>Audi to build all-new F1 engine for 2028 in push for 2030 title</news:title>
     </news:news>
   </url>
 </urlset>
