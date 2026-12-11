@@ -32,12 +32,4 @@
       <news:title>F1 2027 race start times: every Grand Prix in India time</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/brabham-fan-car-1978-swedish-gp.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-09T18:00:00+05:30</news:publication_date>
-      <news:title>How Brabham&#39;s fan car won its only F1 race in Sweden in 1978</news:title>
-    </news:news>
-  </url>
 </urlset>
