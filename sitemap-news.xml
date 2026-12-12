@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/f1-safety-car-facts.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T18:00:00+05:30</news:publication_date>
+      <news:title>Six F1 safety car facts that sound made up, but are true</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/herta-rejects-cadillac-f1-reserve-role.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -22,14 +30,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-12T09:00:00+05:30</news:publication_date>
       <news:title>FIA signs off F1&#39;s 2030 V8 engines and new super licence age rule</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/portuguese-grand-prix-facts.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-10T18:00:00+05:30</news:publication_date>
-      <news:title>Six F1 Portuguese Grand Prix facts that sound made up</news:title>
     </news:news>
   </url>
 </urlset>
