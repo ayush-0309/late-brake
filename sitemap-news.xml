@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/fia-approves-f1-v8-rules-2030.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T09:00:00+05:30</news:publication_date>
+      <news:title>FIA signs off F1&#39;s 2030 V8 engines and new super licence age rule</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/portuguese-grand-prix-facts.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -22,14 +30,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-10T12:00:00+05:30</news:publication_date>
       <news:title>On this day: Alonso returns to Renault and Waché is born</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/f1-2027-race-start-times-india.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-10T09:00:00+05:30</news:publication_date>
-      <news:title>F1 2027 race start times: every Grand Prix in India time</news:title>
     </news:news>
   </url>
 </urlset>
