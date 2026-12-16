@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/fisichella-brazil-2003-win-five-days-later.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16T18:00:00+05:30</news:publication_date>
+      <news:title>How Fisichella won the 2003 Brazilian GP five days later</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/williams-2027-livery-50th-anniversary.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -54,14 +62,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-15T09:00:00+05:30</news:publication_date>
       <news:title>Vasseur resigns as Ferrari F1 team principal after four seasons</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/senna-interlagos-1991-sixth-gear-win.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-14T18:00:00+05:30</news:publication_date>
-      <news:title>How Senna won the 1991 Brazilian GP stuck in sixth gear</news:title>
     </news:news>
   </url>
 </urlset>
