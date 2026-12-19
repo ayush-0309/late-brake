@@ -56,12 +56,4 @@
       <news:title>On this day: Moss wins the Cape GP and Marciello is born</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/ferrari-sf-27-launch-date.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T09:00:00+05:30</news:publication_date>
-      <news:title>Ferrari names 2027 F1 car SF-27 and sets 17 February launch</news:title>
-    </news:news>
-  </url>
 </urlset>
