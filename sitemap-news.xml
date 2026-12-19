@@ -40,12 +40,4 @@
       <news:title>Six Williams F1 facts that sound made up, but are true</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/cadillac-hynes-symonds-leave.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T15:00:00+05:30</news:publication_date>
-      <news:title>Hynes and Symonds leave Cadillac F1 team after debut season</news:title>
-    </news:news>
-  </url>
 </urlset>
