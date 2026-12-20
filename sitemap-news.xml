@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/cadillac-opens-f1-v8-engine-factory.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T09:00:00+05:30</news:publication_date>
+      <news:title>Cadillac opens factory to build its own F1 V8 engines for 2030</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/stewart-monza-1969-closest-finish.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -22,14 +30,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-18T12:00:00+05:30</news:publication_date>
       <news:title>On this day: Force India founder Mallya born, Abecassis dies</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/ferrari-vigna-new-team-boss-criteria.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T09:00:00+05:30</news:publication_date>
-      <news:title>Ferrari to name new F1 team boss before 2027 season, says Vigna</news:title>
     </news:news>
   </url>
 </urlset>
