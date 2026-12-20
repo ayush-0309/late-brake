@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/ferrari-togninalli-leaves.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T15:00:00+05:30</news:publication_date>
+      <news:title>Ferrari F1 head of track engineering Togninalli leaves the team</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/on-this-day-20-december.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -22,14 +30,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-18T18:00:00+05:30</news:publication_date>
       <news:title>How Stewart won Monza and the 1969 F1 title by 0.08 seconds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/moss-monaco-1961-beats-ferrari.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T15:00:00+05:30</news:publication_date>
-      <news:title>How Moss beat Ferrari&#39;s faster cars at Monaco in 1961</news:title>
     </news:news>
   </url>
 </urlset>
