@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/cowell-leaves-aston-martin-david-george-joins.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T09:00:00+05:30</news:publication_date>
+      <news:title>Cowell leaves Aston Martin F1 team as ex-Honda engineer joins</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/brambilla-austria-1975-rain-win.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -54,14 +62,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-20T12:00:00+05:30</news:publication_date>
       <news:title>On this day: Wendlinger is born and Senna tests an IndyCar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/cadillac-opens-f1-v8-engine-factory.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T09:00:00+05:30</news:publication_date>
-      <news:title>Cadillac opens factory to build its own F1 V8 engines for 2030</news:title>
     </news:news>
   </url>
 </urlset>
