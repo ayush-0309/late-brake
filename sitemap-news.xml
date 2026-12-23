@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/prince-bira-siam-f1-first-season.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T18:00:00+05:30</news:publication_date>
+      <news:title>How Prince Bira took Siam&#39;s colours into F1&#39;s first season</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/gasly-monza-2020-first-win.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -54,14 +62,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T09:00:00+05:30</news:publication_date>
       <news:title>Cowell leaves Aston Martin F1 team as ex-Honda engineer joins</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/brambilla-austria-1975-rain-win.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T18:00:00+05:30</news:publication_date>
-      <news:title>How Brambilla won the 1975 Austrian GP and crashed at the flag</news:title>
     </news:news>
   </url>
 </urlset>
