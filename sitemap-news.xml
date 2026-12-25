@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/pace-interlagos-1975-brazilian-one-two.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T09:00:00+05:30</news:publication_date>
+      <news:title>How Carlos Pace led F1&#39;s first Brazilian one-two at Interlagos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/f1-car-number-facts.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -54,14 +62,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-23T12:00:00+05:30</news:publication_date>
       <news:title>On this day: Ferrari&#39;s Alboreto and Jordan&#39;s Gachot are born</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/alpine-2027-launch-gucci-livery.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T09:00:00+05:30</news:publication_date>
-      <news:title>Alpine sets 17 February F1 launch to show new Gucci livery</news:title>
     </news:news>
   </url>
 </urlset>
