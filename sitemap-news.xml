@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/perez-cadillac-brake-problems-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T15:00:00+05:30</news:publication_date>
+      <news:title>Perez says Cadillac&#39;s brake problems showed F1 team&#39;s gaps</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/on-this-day-27-december.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -54,14 +62,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-25T18:00:00+05:30</news:publication_date>
       <news:title>How Phil Hill won the 1961 F1 title on Monza&#39;s darkest day</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/schumacher-silverstone-1998-pit-lane-win.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T15:00:00+05:30</news:publication_date>
-      <news:title>How Schumacher won the 1998 British GP in the pit lane</news:title>
     </news:news>
   </url>
 </urlset>
