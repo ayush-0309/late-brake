@@ -6,6 +6,13 @@
     <description>Formula 1 news, history, fun facts and what happened on this day.</description>
     <language>en</language>
     <item>
+      <title>How Hamilton won the 2020 British GP on three wheels</title>
+      <link>https://www.latebrake.in/blog/hamilton-silverstone-2020-three-wheels.html</link>
+      <guid>https://www.latebrake.in/blog/hamilton-silverstone-2020-three-wheels.html</guid>
+      <pubDate>Tue, 29 Dec 2026 12:30:00 GMT</pubDate>
+      <description>Lewis Hamilton&#39;s front-left tyre failed on the last lap at Silverstone in 2020, but he limped home to win by 5.856 seconds from Max Verstappen.</description>
+    </item>
+    <item>
       <title>How Verstappen won the 2019 Austrian GP for Honda&#39;s first F1 win</title>
       <link>https://www.latebrake.in/blog/verstappen-austria-2019-honda-first-win.html</link>
       <guid>https://www.latebrake.in/blog/verstappen-austria-2019-honda-first-win.html</guid>
@@ -207,13 +214,6 @@
       <guid>https://www.latebrake.in/blog/aston-martin-dbr4-1959-f1-debut.html</guid>
       <pubDate>Tue, 22 Dec 2026 09:30:00 GMT</pubDate>
       <description>Aston Martin&#39;s DBR4 was tested in 1957 but did not race in F1 until 1959, when its design was already outdated. It never scored a point.</description>
-    </item>
-    <item>
-      <title>On this day: Levegh is born and Taylor beats Clark in Durban</title>
-      <link>https://www.latebrake.in/blog/on-this-day-22-december.html</link>
-      <guid>https://www.latebrake.in/blog/on-this-day-22-december.html</guid>
-      <pubDate>Tue, 22 Dec 2026 06:30:00 GMT</pubDate>
-      <description>On 22 December, Talbot-Lago driver Pierre Levegh was born in 1905, and Trevor Taylor won the 1962 Natal Grand Prix ahead of Jim Clark.</description>
     </item>
   </channel>
 </rss>
