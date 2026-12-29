@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/on-this-day-29-december.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T12:00:00+05:30</news:publication_date>
+      <news:title>On this day: McNish is born, Beuttler and de Ferran die</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/rindt-monaco-1970-brabham-last-corner.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -54,14 +62,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T15:00:00+05:30</news:publication_date>
       <news:title>Perez says Cadillac&#39;s brake problems showed F1 team&#39;s gaps</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/on-this-day-27-december.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T12:00:00+05:30</news:publication_date>
-      <news:title>On this day: Hans Stuck, Boullion and d&#39;Ambrosio are born</news:title>
     </news:news>
   </url>
 </urlset>
