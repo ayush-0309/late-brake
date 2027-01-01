@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/on-this-day-1-january.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T12:00:00+05:30</news:publication_date>
+      <news:title>On this day: Stewart&#39;s F1 debut and Clark&#39;s record 25th win</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/norris-mbe-new-year-honours.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -54,14 +62,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-30T15:00:00+05:30</news:publication_date>
       <news:title>How Fangio dodged a nine-car pile-up to win at Monaco in 1950</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/on-this-day-30-december.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-30T12:00:00+05:30</news:publication_date>
-      <news:title>On this day: Spence, Lauda rescuer Edwards and Hesnault born</news:title>
     </news:news>
   </url>
 </urlset>
