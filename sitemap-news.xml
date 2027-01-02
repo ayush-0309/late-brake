@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/rodriguez-spa-1970-brm-win.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T15:00:00+05:30</news:publication_date>
+      <news:title>How Pedro Rodríguez won the 1970 Belgian GP on the old Spa</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/on-this-day-2-january.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -54,14 +62,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-31T18:00:00+05:30</news:publication_date>
       <news:title>How Trulli led the 1997 Austrian GP until his engine blew</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/ben-sulayem-f1-driver-pay-allowance.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-31T15:00:00+05:30</news:publication_date>
-      <news:title>FIA&#39;s Ben Sulayem calls for an &#39;allowance&#39; to limit F1 driver pay</news:title>
     </news:news>
   </url>
 </urlset>
