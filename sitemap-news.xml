@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.latebrake.in/blog/senna-monaco-1988-portier-crash.html</loc>
+    <news:news>
+      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T18:00:00+05:30</news:publication_date>
+      <news:title>How Senna threw away the 1988 Monaco GP with 11 laps to go</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.latebrake.in/blog/rodriguez-spa-1970-brm-win.html</loc>
     <news:news>
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
@@ -54,14 +62,6 @@
       <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2027-01-01T09:00:00+05:30</news:publication_date>
       <news:title>Lando Norris made an MBE in the New Year Honours</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.latebrake.in/blog/trulli-austria-1997-prost-lead.html</loc>
-    <news:news>
-      <news:publication><news:name>Late Brake</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-31T18:00:00+05:30</news:publication_date>
-      <news:title>How Trulli led the 1997 Austrian GP until his engine blew</news:title>
     </news:news>
   </url>
 </urlset>
